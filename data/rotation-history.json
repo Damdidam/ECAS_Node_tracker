@@ -8491,7 +8491,18 @@
       "responseTimeMs": 1,
       "failover": false,
       "error": null
+    },
+    {
+      "timestamp": "2026-12-03T08:41:28.795Z",
+      "status": "FETCH_ERROR",
+      "nodeShortId": null,
+      "nodeLabel": null,
+      "nodeHost": null,
+      "version": null,
+      "responseTimeMs": null,
+      "failover": false,
+      "error": "Timeout"
     }
   ],
-  "lastUpdated": "2026-12-02T03:58:06.364Z"
+  "lastUpdated": "2026-12-03T08:41:28.795Z"
 }
