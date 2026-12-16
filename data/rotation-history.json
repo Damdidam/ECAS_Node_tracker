@@ -8656,7 +8656,18 @@
       "responseTimeMs": 2,
       "failover": true,
       "error": null
+    },
+    {
+      "timestamp": "2026-12-16T02:48:14.499Z",
+      "status": "FETCH_ERROR",
+      "nodeShortId": null,
+      "nodeLabel": null,
+      "nodeHost": null,
+      "version": null,
+      "responseTimeMs": null,
+      "failover": false,
+      "error": "read ECONNRESET"
     }
   ],
-  "lastUpdated": "2026-12-15T03:12:04.985Z"
+  "lastUpdated": "2026-12-16T02:48:14.499Z"
 }
