@@ -8788,7 +8788,18 @@
       "responseTimeMs": 2,
       "failover": false,
       "error": null
+    },
+    {
+      "timestamp": "2026-12-21T16:38:54.963Z",
+      "status": "OK",
+      "nodeShortId": "i069",
+      "nodeLabel": "IDT069",
+      "nodeHost": "idt183069",
+      "version": "10.2.4",
+      "responseTimeMs": 8,
+      "failover": false,
+      "error": null
     }
   ],
-  "lastUpdated": "2026-12-20T22:07:07.464Z"
+  "lastUpdated": "2026-12-21T16:38:54.963Z"
 }
